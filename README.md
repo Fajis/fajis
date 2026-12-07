@@ -50,7 +50,6 @@ iPhone versions are coming soon.
 
 <!--START_SECTION:activity-->
 - Pushed 1 commit to [Fajis/fajis.github.io](https://github.com/Fajis/fajis.github.io)
-- Starred [ekimakes/unearth](https://github.com/ekimakes/unearth)
 <!--END_SECTION:activity-->
 
 <picture>
@@ -63,6 +62,6 @@ iPhone versions are coming soon.
 
 <sub>Before development I worked in sales and finance (2015–2023). MBA in Finance Management.
 <!--START_SECTION:updated-->
-This page updates itself every day. Last update: 06 Dec 2026.
+This page updates itself every day. Last update: 07 Dec 2026.
 <!--END_SECTION:updated-->
 </sub>
