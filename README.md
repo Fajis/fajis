@@ -62,6 +62,6 @@ iPhone versions are coming soon.
 
 <sub>Before development I worked in sales and finance (2015–2023). MBA in Finance Management.
 <!--START_SECTION:updated-->
-This page updates itself every day. Last update: 01 Jan 2027.
+This page updates itself every day. Last update: 02 Jan 2027.
 <!--END_SECTION:updated-->
 </sub>
